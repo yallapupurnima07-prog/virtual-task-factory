@@ -1,0 +1,6 @@
+{
+  "name": "Visual Task Factory",
+  "description": "Test. Compare. Verify. Understand AI Vision. An evaluation platform to benchmark AI vision models against independently verified ground truth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
